@@ -20,4 +20,4 @@ So change, learn, die, repeat. Like Kiriya, like KillerCage. And don't be afraid
 
 So go forth and hold back nothing. Fight, die, be reborn, learn, fight. Rinse, repeat, ad infinitum.
 
-AAHHAHAHAHAHAHAHAH I AM KILLERCAGE!!! KILL! KILL! KILL! FOR ME, FOR US and THE FULL METAL BITCH!!!
+AAHHAHAHAHAHAHAHAH I AM KILLERCAGE!!! KILL! KILL! KILL! FOR US and THE FULL METAL BITCH!!!
